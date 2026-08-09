@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>دعوة خطوبة | رنيم & ياسر</title>
+  <meta name="description" content="دعوة خطوبة سعيدة - رنيم وياسر" />
+  
+  <!-- Open Graph / Link Preview tags -->
+  <meta property="og:title" content="دعوة خطوبة | رنيم & ياسر" />
+  <meta property="og:description" content="يتشرف Dr/ رنيم و Eng/ ياسر بدعوتكم لحضور حفل الخطوبة. نأمل حضوركم ومشاركتكم فرحتنا 💍" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Petals Rain -->
+  <div id="petals-container" aria-hidden="true"></div>
+
+  <!-- Music Player -->
+  <div class="music-player" id="musicPlayer">
+    <div class="music-icon" id="musicToggle" onclick="toggleMusic()" title="تشغيل/إيقاف الموسيقى">
+      <svg id="playIcon" viewBox="0 0 24 24" width="22" height="22" fill="white">
+        <path d="M8 5v14l11-7z"/>
+      </svg>
+      <svg id="pauseIcon" viewBox="0 0 24 24" width="22" height="22" fill="white" style="display:none">
+        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+      </svg>
+      <div class="music-waves" id="musicWaves">
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+    <audio id="bgMusic" loop>
+      <source src="music.webm" type="audio/webm" />
+    </audio>
+  </div>
+
+  <!-- MAIN INVITATION -->
+  <div class="invitation-wrapper">
+
+    <!-- Floral Top -->
+    <div class="floral-top"></div>
+
+    <div class="card">
+
+      <!-- Bismillah -->
+      <div class="bismillah animate-fade" style="--delay: 0.2s">
+        بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
+      </div>
+
+      <!-- Title -->
+      <div class="title animate-fade" style="--delay: 0.5s">
+        خِطُوبَةٌ سَعِيدَةٌ
+        <div class="title-ornament">✦ ✦ ✦</div>
+      </div>
+
+      <!-- Invitation Text -->
+      <div class="invite-text animate-fade" style="--delay: 0.8s">
+        نُوقِد الشُّمُوعَ وَنَنْثُرُ الزُّهُورَ وَنَدُقُّ الدُّفُوفَ
+        <br />
+        احتفالاً بخطوبةِ المَحبوبَيْن
+      </div>
+
+      <!-- Divider -->
+      <div class="divider animate-fade" style="--delay: 1s">
+        <span></span><span class="diamond">💍</span><span></span>
+      </div>
+
+      <!-- Monogram -->
+      <div class="monogram animate-scale" style="--delay: 1.2s">
+        <span class="letter-r">ر</span>
+        <span class="heart-between">♡</span>
+        <span class="letter-y">ي</span>
+      </div>
+
+      <!-- Names -->
+      <div class="names animate-fade" style="--delay: 1.5s">
+        <div class="name-block">
+          <span class="name-title">Dr/</span>
+          <span class="name-bride">رَنِيم</span>
+        </div>
+        <span class="name-sep">❤️</span>
+        <div class="name-block">
+          <span class="name-title">Eng/</span>
+          <span class="name-groom">يَاسِر</span>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="divider animate-fade" style="--delay: 1.7s">
+        <span></span><span class="diamond">🌸</span><span></span>
+      </div>
+
+      <!-- Countdown -->
+      <div class="date-section animate-fade" style="--delay: 2s">
+        <div class="event-date" id="eventDateDisplay">🗓️ الإثنين، 10 أغسطس 2026</div>
+        <div class="countdown" id="countdown">
+          <div class="count-box">
+            <span id="days">00</span>
+            <label>يوم</label>
+          </div>
+          <div class="count-sep">:</div>
+          <div class="count-box">
+            <span id="hours">00</span>
+            <label>ساعة</label>
+          </div>
+          <div class="count-sep">:</div>
+          <div class="count-box">
+            <span id="minutes">00</span>
+            <label>دقيقة</label>
+          </div>
+          <div class="count-sep">:</div>
+          <div class="count-box">
+            <span id="seconds">00</span>
+            <label>ثانية</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location Card -->
+      <div class="location-card animate-fade" id="locationCard" style="--delay: 2.2s;">
+        <div class="location-icon">📍</div>
+        <div class="location-details">
+          <div class="location-name" id="locationNameDisplay">بورسعيد : تعاونيات الجيزة بجوار نادي الرباط عماره الامام البخاري مدخل واحد مميز</div>
+          <a class="location-link" id="locationLinkDisplay" href="https://maps.app.goo.gl/9KygpojALeEJhGC19" target="_blank">
+            افتح في خرائط جوجل ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Closing Message -->
+      <div class="closing animate-fade" style="--delay: 2.4s">
+        بِحُضُورِكُمْ يَتِمُّ لَنَا الْفَرَحُ وَالسُّرُورُ
+      </div>
+
+      <!-- Dua -->
+      <div class="dua animate-fade" style="--delay: 2.6s">
+        اللَّهُمَّ بَارِكْ لَهُمَا وَبَارِكْ عَلَيْهِمَا وَاجْمَعْ بَيْنَهُمَا فِي خَيْرٍ 🤲
+      </div>
+
+    </div>
+
+    <!-- Floral Bottom -->
+    <div class="floral-bottom"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
